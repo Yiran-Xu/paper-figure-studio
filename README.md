@@ -6,7 +6,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-AI 驱动的学术论文配图生成平台。上传论文 → AI 分析内容生成 Prompt → 一键生成高质量科研配图。基于开源项目https://github.com/LigphiDonk/academic-figure-generator，新增更多 OpenA I兼容文本/图片接口
+AI 驱动的学术论文配图生成平台。上传论文 → AI 分析内容生成 Prompt → 一键生成高质量科研配图。基于开源项目 https://github.com/LigphiDonk/academic-figure-generator, 新增更多 OpenA I兼容文本/图片接口
 
 > **一句话**：把"写完论文还要画图"的痛点，变成「上传 → 确认 → 下载」三步流程。
 
