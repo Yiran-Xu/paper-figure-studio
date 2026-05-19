@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capability set for the Paper Figure Studio desktop shell.","local":true,"windows":["main"],"permissions":["core:default",{"identifier":"http:default","allow":[{"url":"http://**"},{"url":"https://**"}]}]}}

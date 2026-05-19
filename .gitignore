@@ -1,0 +1,33 @@
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+.DS_Store
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Local Codex/OpenHands session state
+.omc/
+**/.omc/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Rust / Tauri
+**/target/
+desktop/src-tauri/icons/icon.iconset/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
