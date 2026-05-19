@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "icons:sync": "node ./scripts/icons-sync.mjs",
+    "tauri": "tauri",
     "tauri:dev": "npm run icons:sync && tauri dev",
     "tauri:build": "npm run icons:sync && tauri build"
   },
